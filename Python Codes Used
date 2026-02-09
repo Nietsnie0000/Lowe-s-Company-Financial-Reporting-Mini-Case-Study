@@ -1,0 +1,38 @@
+import streamlit as st
+import pandas as pd
+
+
+st.set_page_config(
+   page_title="Main Page"
+)
+
+
+st.header("Accounting Work Examples Demonstrated")
+st.write("Attached in this 2-3 page summary will include details such as journal entries, income tax, and deductions.")
+st.write("Coded by: Patrick Green")
+
+
+#separate section
+st.write("In this section, there will include a detailed report of how Lowe's reported their income tax along with their sales.")
+
+
+st.balloons()
+
+
+button1 = st.button("Excel Data")
+if button1:
+   st.write("Attached below is the demonstration for Lowe's 2024 Annual report income tax document:")
+   df = pd.read_excel(r"C:\Users\Patrick\Downloads\Lowe's Income Tax Summary 2024.xlsx")
+   st.dataframe(df)
+   st.success("Lowe's Income Tax Successful")
+   st.write("According to the excel statement, this improvises that the tax rate has decreased by 4.7% from the past year. In addition, this shows that the net deferred tax assets has decreased by $2 million, almost a 1% decrease.")
+
+
+st.sidebar.success("Journal Entry Example from Coursera Accounting Certification Course")
+
+
+value = ["Total Assets 2024- $41.79 Billion", "Total Assets 2023- $43.7 Billion"]
+
+
+st.write(value)
+st.write("This also assists with implying the fact that between the years 2023 and 2024, Lowe's total assets have decreased by approximately $1.91 Billion.")
